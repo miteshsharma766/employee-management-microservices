@@ -1,0 +1,68 @@
+package com.mitesh.employee_service.service;
+
+import java.util.List;
+
+import org.springframework.stereotype.Service;
+
+import com.mitesh.employee_service.dto.EmployeeResponse;
+import com.mitesh.employee_service.entity.Employee;
+import com.mitesh.employee_service.repository.EmployeeRepository;
+
+@Service
+public class EmployeeService {
+
+    private final EmployeeRepository repository;
+
+    public EmployeeService(EmployeeRepository repository) {
+        this.repository = repository;
+    }
+
+    // Save
+    public EmployeeResponse save(Employee request) {
+    	Employee employee = new Employee();
+    	employee.setDepartment(request.getDepartment());
+    	employee.setEmail(request.getEmail());
+    	employee.setName(request.getName());
+    	employee.setSalary(request.getSalary());
+    	
+    	Employee saved = repository.save(employee);
+    	
+    	return new EmployeeResponse(saved.getId(),saved.getName(),saved.getEmail(),saved.getDepartment(),saved.getSalary());
+//        return repository.save(employee);
+    }
+
+    // Get All
+    public List<Employee> getAll() {
+        return repository.findAll();
+    }
+
+    // Get By Id
+    public Employee getById(Long id) {
+        return repository.findById(id).orElse(null);
+    }
+
+    // Update
+    public Employee update(Long id, Employee employee) {
+
+        Employee existing = repository.findById(id).orElse(null);
+
+        if (existing != null) {
+            existing.setName(employee.getName());
+            existing.setEmail(employee.getEmail());
+            existing.setDepartment(employee.getDepartment());
+            existing.setSalary(employee.getSalary());
+
+            return repository.save(existing);
+        }
+
+        return null;
+    }
+
+    // Delete
+    public String delete(Long id) {
+
+        repository.deleteById(id);
+
+        return "Employee Deleted Successfully";
+    }
+}

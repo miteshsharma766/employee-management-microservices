@@ -1,0 +1,17 @@
+package com.mitesh.department_service.service;
+
+import com.mitesh.department_service.dto.DepartmentResponse;
+import com.mitesh.department_service.repository.DepartmentRepository;
+
+public class DepartmentService {
+	private final DepartmentRepository repository;
+	
+	public DepartmentService(DepartmentRepository repository) {
+		this.repository=repository;
+	}
+	
+	public DepartmentResponse saveDepartment() {
+		return DepartmentResponse;
+	}
+	
+}

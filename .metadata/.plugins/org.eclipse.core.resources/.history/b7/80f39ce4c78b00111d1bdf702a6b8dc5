@@ -1,0 +1,46 @@
+package com.mitesh.department_service.dto;
+
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Positive;
+
+public class DepartmentRequest {
+	
+	@NotBlank(message = "Name is required")
+    private String departmentName;
+
+    @NotBlank(message = "departmentCode is required")
+    private String departmentCode;
+
+    @Positive(message = "location is required")
+    private Double location;
+
+    public DepartmentRequest() {
+    }
+
+	public String getDepartmentName() {
+		return departmentName;
+	}
+
+	public void setDepartmentName(String departmentName) {
+		this.departmentName = departmentName;
+	}
+
+	public String getDepartmentCode() {
+		return departmentCode;
+	}
+
+	public void setDepartmentCode(String departmentCode) {
+		this.departmentCode = departmentCode;
+	}
+
+	public Double getLocation() {
+		return location;
+	}
+
+	public void setLocation(Double location) {
+		this.location = location;
+	}
+
+    
+}

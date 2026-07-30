@@ -1,0 +1,5 @@
+package com.mitesh.employee_service.dto;
+
+public class DepartmentResponse {
+
+}

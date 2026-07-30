@@ -1,0 +1,5 @@
+package com.mitesh.department_service.service;
+
+public class DepartmentService {
+
+}

@@ -1,0 +1,25 @@
+package com.mitesh.department_service.service;
+
+import com.mitesh.department_service.dto.DepartmentRequest;
+import com.mitesh.department_service.dto.DepartmentResponse;
+import com.mitesh.department_service.entity.Department;
+import com.mitesh.department_service.repository.DepartmentRepository;
+
+public class DepartmentService {
+	private final DepartmentRepository repository;
+	
+	public DepartmentService(DepartmentRepository repository) {
+		this.repository=repository;
+	}
+	
+	public DepartmentResponse saveDepartment(DepartmentRequest request) {
+		Department department= new Department();
+		department.setDepartmentName(request.getDepartmentName());
+		department.setDepartmentCode(request.getDepartmentCode());
+		department.setLocation(request.getLocation());
+		
+		Department saved = repository.save(department);
+		return new DepartmentResponse(saved.getId(),saved.getDepartmentName(),saved.getDepartmentCode(),saved.getLocation());
+	}
+	
+}

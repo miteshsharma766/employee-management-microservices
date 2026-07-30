@@ -1,0 +1,5 @@
+package com.mitesh.employee_service.entity;
+
+public class Employee {
+
+}

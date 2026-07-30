@@ -1,0 +1,5 @@
+package com.mitesh.employee_service.exception;
+
+public class GlobalExceptionHandler {
+
+}

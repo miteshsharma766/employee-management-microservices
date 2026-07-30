@@ -1,0 +1,29 @@
+package com.mitesh.employee_service.controller;
+
+import java.util.List;
+
+import org.springframework.web.bind.annotation.*;
+
+import com.mitesh.employee_service.entity.Employee;
+import com.mitesh.employee_service.service.EmployeeService;
+
+@RestController
+@RequestMapping("/employees")
+public class EmployeeController {
+
+    private final EmployeeService service;
+
+    public EmployeeController(EmployeeService service) {
+        this.service = service;
+    }
+
+    @PostMapping
+    public Employee save(@RequestBody Employee employee) {
+        return service.save(employee);
+    }
+
+    @GetMapping
+    public List<Employee> getAll() {
+        return service.getAll();
+    }
+}

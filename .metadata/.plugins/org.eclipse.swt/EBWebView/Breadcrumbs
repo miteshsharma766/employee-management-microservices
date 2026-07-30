@@ -1,0 +1,72 @@
+6:42:01 Memory Pressure: Critical
+6:42:06 Memory Pressure: Critical
+6:42:11 Memory Pressure: Critical
+6:42:16 Memory Pressure: Critical
+6:42:21 Memory Pressure: Critical
+6:42:26 Memory Pressure: Critical
+6:42:31 Memory Pressure: Critical
+6:42:36 Memory Pressure: Critical
+6:42:41 Memory Pressure: Critical
+6:42:46 Memory Pressure: Critical
+6:42:51 Memory Pressure: Critical
+6:42:56 Memory Pressure: Critical
+6:43:01 Memory Pressure: Critical
+6:43:06 Memory Pressure: Critical
+6:43:11 Memory Pressure: Critical
+6:43:16 Memory Pressure: Critical
+6:43:21 Memory Pressure: Critical
+6:43:26 Memory Pressure: Critical
+6:43:31 Memory Pressure: Moderate
+6:43:37 Memory Pressure: Critical
+6:43:42 Memory Pressure: Critical
+6:43:47 Memory Pressure: Moderate
+6:43:57 Memory Pressure: Moderate
+6:44:07 Memory Pressure: Moderate
+6:44:17 Memory Pressure: Moderate
+6:44:27 Memory Pressure: Moderate
+6:44:37 Memory Pressure: Moderate
+6:44:47 Memory Pressure: Moderate
+6:44:57 Memory Pressure: Moderate
+6:45:07 Memory Pressure: Moderate
+6:45:17 Memory Pressure: Moderate
+6:45:27 Memory Pressure: Moderate
+6:45:37 Memory Pressure: Moderate
+6:45:47 Memory Pressure: Moderate
+6:45:57 Memory Pressure: Moderate
+6:46:02 Memory Pressure: Critical
+6:46:07 Memory Pressure: Critical
+6:46:12 Memory Pressure: Critical
+6:46:17 Memory Pressure: Moderate
+6:46:22 Memory Pressure: Critical
+6:46:27 Memory Pressure: Critical
+6:46:32 Memory Pressure: Critical
+6:46:37 Memory Pressure: Critical
+6:46:42 Memory Pressure: Critical
+6:46:47 Memory Pressure: Critical
+6:46:52 Memory Pressure: Critical
+6:46:57 Memory Pressure: Critical
+6:47:01 Microsoft.NewBrowser_Popup
+6:47:01 Microsoft.BrowserList.AddBrowser
+6:47:01 Browser27 Insert active Tab27 at 0
+6:47:01 Tab27 StartNav231 #auto_toplevel
+6:47:01 Tab27 StartNav232 #typed
+6:47:01 Tab27 FinishNav232 ERR_ABORTED
+6:47:01 Tab27 StartNav233 #typed
+6:47:01 Tab27 FinishNav231
+6:47:01 Tab27 PageLoad
+6:47:01 Tab27 FinishNav233
+6:47:01 Tab27 PageLoad
+6:47:02 Memory Pressure: Critical
+6:47:07 Memory Pressure: Critical
+6:47:12 Memory Pressure: Critical
+6:47:14 Tab27 StartNav234 #typed
+6:47:14 Tab27 FinishNav234
+6:47:14 Tab27 PageLoad
+6:47:17 Memory Pressure: Critical
+6:47:22 Memory Pressure: Critical
+6:47:27 Memory Pressure: Critical
+6:47:32 Memory Pressure: Critical
+6:47:37 Memory Pressure: Critical
+6:47:42 Memory Pressure: Critical
+6:47:47 Memory Pressure: Critical
+6:47:52 Memory Pressure: Critical
